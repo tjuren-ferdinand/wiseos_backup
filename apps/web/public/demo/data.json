@@ -1,0 +1,256 @@
+{
+  "courses": [
+    {
+      "id": "fysik2",
+      "name": "Fysik 2",
+      "code": "FYSFYS02",
+      "description": "Fördjupningskurs i fysik med mekanik, svängningar, vågrörelser och modern fysik.",
+      "gradeThresholds": {
+        "A": 90,
+        "B": 80,
+        "C": 65,
+        "D": 50,
+        "E": 35,
+        "F": 0
+      }
+    },
+    {
+      "id": "matte4",
+      "name": "Matematik 4",
+      "code": "MATMAT04",
+      "description": "Avancerad matematik med komplexa tal, differentialekvationer och linjär algebra.",
+      "gradeThresholds": {
+        "A": 90,
+        "B": 80,
+        "C": 65,
+        "D": 50,
+        "E": 35,
+        "F": 0
+      }
+    },
+    {
+      "id": "kemi2",
+      "name": "Kemi 2",
+      "code": "KEMKEM02",
+      "description": "Fördjupning i organisk kemi, reaktionskinetik och kemisk jämvikt.",
+      "gradeThresholds": {
+        "A": 90,
+        "B": 80,
+        "C": 65,
+        "D": 50,
+        "E": 35,
+        "F": 0
+      }
+    },
+    {
+      "id": "prog1",
+      "name": "Programmering 1",
+      "code": "PRRPRR01",
+      "description": "Grundläggande programmering med Python, algoritmer och datastrukturer.",
+      "gradeThresholds": {
+        "A": 90,
+        "B": 80,
+        "C": 65,
+        "D": 50,
+        "E": 35,
+        "F": 0
+      }
+    },
+    {
+      "id": "teknik1",
+      "name": "Teknik 1",
+      "code": "TEKTEK01",
+      "description": "Tekniska system, konstruktion och hållbar utveckling.",
+      "gradeThresholds": {
+        "A": 90,
+        "B": 80,
+        "C": 65,
+        "D": 50,
+        "E": 35,
+        "F": 0
+      }
+    }
+  ],
+  "classes": [
+    {
+      "id": "82a0e8a2-ac15-43b0-9900-c68a06acd323",
+      "name": "NA22B",
+      "kursId": "fysik2",
+      "students": [
+        {
+          "id": "1b5fead8-c110-4947-8553-57f1ef23d006",
+          "name": "Elin Karlsson",
+          "identifier": "NA22B-001"
+        }
+      ],
+      "gradingParams": null,
+      "gradeThresholds": null,
+      "createdAt": "2026-08-18T11:39:23.508424"
+    }
+  ],
+  "tests": [
+    {
+      "id": "d7d2f562-949b-4756-adbe-7beec1379778",
+      "klassId": "82a0e8a2-ac15-43b0-9900-c68a06acd323",
+      "title": "nkij",
+      "date": "2026-08-18",
+      "maxPoints": 20.0,
+      "facitMode": "ai_generated",
+      "facit": "",
+      "customParams": "",
+      "questions": [],
+      "status": "review",
+      "createdAt": "2026-08-18T17:44:50.799839"
+    },
+    {
+      "id": "9dc3a33e-b3b1-4d68-a727-32beb38c00f7",
+      "klassId": "82a0e8a2-ac15-43b0-9900-c68a06acd323",
+      "title": "tetsr",
+      "date": "2026-08-18",
+      "maxPoints": 20.0,
+      "facitMode": "ai_generated",
+      "facit": "",
+      "customParams": "",
+      "questions": [],
+      "status": "draft",
+      "createdAt": "2026-08-18T17:41:50.349158"
+    },
+    {
+      "id": "9dde30a1-e73e-4968-83cf-b6238050c84f",
+      "klassId": "82a0e8a2-ac15-43b0-9900-c68a06acd323",
+      "title": "kkl",
+      "date": "2026-08-18",
+      "maxPoints": 20.0,
+      "facitMode": "ai_generated",
+      "facit": "",
+      "customParams": "",
+      "questions": [],
+      "status": "draft",
+      "createdAt": "2026-08-18T15:41:48.132800"
+    }
+  ],
+  "results": [
+    {
+      "id": "576421ab-eaa0-4ebd-8335-57b783b6eeea",
+      "provId": "d7d2f562-949b-4756-adbe-7beec1379778",
+      "studentId": null,
+      "studentName": "Img",
+      "identificationMethod": "name_field",
+      "identificationConfidence": 1.0,
+      "steps": [
+        {
+          "id": "72676262-aa53-41ab-a2cd-395b9d873daf",
+          "questionId": null,
+          "label": "Uppgift 1a · Slutsvar",
+          "maxPoints": 5.0,
+          "earnedPoints": 2.5,
+          "status": "partial",
+          "feedback": "Hej! Bra kämpat! Du använder helt rätt enhet (m/s) och har koll på att tyngdaccelerationen $g = 9,8 \\text{ m/s}^2$ ska användas. Superbra!\n\n**Var det blev fel:** \nDitt svar $9,8 \\text{ m/s}$ är hastigheten efter 1 sekund. I den här uppgiften faller föremålet i 2 sekunder.\n\n**Rätt tillvägagångssätt:** \nHastigheten vid fritt fall beräknas med formeln $v = g \\cdot t$. När tiden $t = 2 \\text{ s}$ multiplicerar du accelerationen med tiden:  \n$v = 9,8 \\text{ m/s}^2 \\cdot 2 \\text{ s} = 19,6 \\text{ m/s}$.\n\n**Övningsuppgift:** \nVad blir föremålets hastighet om det istället får falla fritt i 3 sekunder? Lycka till!",
+          "studentWork": "v = 9.8 m/s",
+          "correctAnswer": null
+        },
+        {
+          "id": "f0ba38e3-cf45-456b-b57d-aab822cfff73",
+          "questionId": null,
+          "label": "Uppgift 1b · Slutsvar",
+          "maxPoints": 4.0,
+          "earnedPoints": 2.0,
+          "status": "partial",
+          "feedback": "Hej! Bra kämpat med uppgiften!\n\n**Vad som blev fel:** Du angav hastigheten ($v = 9{,}8\\text{ m/s}$), men uppgiften frågade efter tiden",
+          "studentWork": "v = 9.8 m/s",
+          "correctAnswer": null
+        },
+        {
+          "id": "46a8fa79-fa42-4a79-85fa-9f74a8f075f2",
+          "questionId": null,
+          "label": "Uppgift 2 · Slutsvar",
+          "maxPoints": 5.0,
+          "earnedPoints": 2.5,
+          "status": "partial",
+          "feedback": "Hej! Vad roligt att du kämpar på, du är helt klart något på spåren!\n\n**Beröm:** Superbra att du kom ihåg värdet $9,8$! Det visar att du koll på att tyngdkraften ($g = 9,8 \\text{ m/s}^2$) ska användas här.\n\n**Vad som blev fel:** Du angav $9,8 \\text{ m/s}$ som svar ($v$), vilket är hastighet/acceleration. Uppgiften frågade dock efter *kraften* ($F$), mätt i Newton (N). Du glömde att multiplicera med objektets massa.\n\n**Rätt tillvägagångssätt:** Använd formeln för tyngdkraft: $F = m \\cdot g$. \nOm massan är $150 \\text{ kg}$ räknar du:\n$F = 150 \\text{ kg} \\cdot 9,8 \\text{ m/s}^2 = 1470 \\text{ N}$.\n\n**Liknande övning:**\nBeräkna kraften ($F$) som påverkar ett objekt med massan $100 \\text{ kg}$. (Använd $g = 9,8 \\text{ m/s}^2$). Lycka till!",
+          "studentWork": "v = 9.8 m/s",
+          "correctAnswer": null
+        },
+        {
+          "id": "f258c26c-c773-4b2a-b157-6f67dd778790",
+          "questionId": null,
+          "label": "Uppgift 3 · Slutsvar",
+          "maxPoints": 4.0,
+          "earnedPoints": 2.0,
+          "status": "partial",
+          "feedback": "**Word Count Check:** ~115 words. Well within the 150-word limit.\n    *   **Structure Check:**\n        1. Identified error? Yes (v vs a, m",
+          "studentWork": "v = 9.8 m/s",
+          "correctAnswer": null
+        }
+      ],
+      "totalScore": 9.0,
+      "maxScore": 18.0,
+      "percentage": 50.0,
+      "grade": null,
+      "feedback": null,
+      "scannedAt": "2026-08-18T17:46:29.474075",
+      "gradedAt": null
+    },
+    {
+      "id": "7db1ec86-5216-4ade-9ab1-b60cd868fc7e",
+      "provId": "9dde30a1-e73e-4968-83cf-b6238050c84f",
+      "studentId": null,
+      "studentName": "Hyhktqpfc L",
+      "identificationMethod": "name_field",
+      "identificationConfidence": 1.0,
+      "steps": [
+        {
+          "id": "760c6c13-5149-4f3b-b76b-9c7ea5dd3e01",
+          "questionId": null,
+          "label": "Uppgift 1a · Slutsvar",
+          "maxPoints": 5.0,
+          "earnedPoints": 2.5,
+          "status": "partial",
+          "feedback": "Hej! Bra kämpat att du tog dig an uppgiften!\n\n**Vad som blev tokigt:**\nDu angav $a = 2{,}5$, men uppgiften efterfrågade hastigheten ($v$), som ska vara $19{,}6\\text{ m/s}$. Det blev alltså fel både på storhet (acceleration istället för hastighet) och själva värdet.\n\n**Rätt tillvägagångssätt:**\nFör att hitta hastigheten $v$ vid ett fritt fall använder vi formeln $v = g \\cdot t$. Om tyngdaccelerationen är $g = 9{,}8\\text{ m/s}^2$ och tiden är $t = 2\\text{ s}$, räknar vi ut det så här:  \n$v =",
+          "studentWork": "a = 2.5",
+          "correctAnswer": null
+        },
+        {
+          "id": "5e6146b9-e8e3-4196-8e8c-2da2b7456f8a",
+          "questionId": null,
+          "label": "Uppgift 1b · Slutsvar",
+          "maxPoints": 4.0,
+          "earnedPoints": 2.0,
+          "status": "partial",
+          "feedback": "Hej! Bra jobbat med att du tar dig an uppgiften och kämpar på med dina uträkningar!\n\nHär har det blivit ett litet missförstånd. Du har beräknat acceleration",
+          "studentWork": "a = 2.5",
+          "correctAnswer": null
+        },
+        {
+          "id": "7240d3a3-8499-446b-af68-0dd905406a17",
+          "questionId": null,
+          "label": "Uppgift 2 · Slutsvar",
+          "maxPoints": 5.0,
+          "earnedPoints": 2.5,
+          "status": "partial",
+          "feedback": "Snyggt jobbat! Du har räknat ut accelerationen $a = 2,5$ helt korrekt, vilket är ett jättebra och nödvändigt delsteg.\n\nDet som saknas är det sista steget i uppgiften. Du stannade vid accelerationen, men uppgiften frågade efter kraften ($F$). För att komma ända i mål behöver du använda Newtons andra lag ($F = m \\cdot a$) och multiplicera accelerationen med massan. Då får du den sökte kraften $F = 1470\\text{ N}$.\n\nKom ihåg att alltid dubbelkolla sista raden i uppgiften så att du svarar på rätt storhet!\n\n**Liknande övningsuppgift:**\nEn bil med massan $m = 600\\text{ kg}$ har accelerationen $a = 2\\text{ m/s}^2$. Beräkna kraften $F$.",
+          "studentWork": "a = 2.5",
+          "correctAnswer": null
+        },
+        {
+          "id": "be8310b7-d71f-4f29-9a78-9415641f050f",
+          "questionId": null,
+          "label": "Uppgift 3 · Slutsvar",
+          "maxPoints": 4.0,
+          "earnedPoints": 2.0,
+          "status": "partial",
+          "feedback": "Snyggt jobbat! Du har räknat ut helt rätt siffervärde (2,5) – mycket bra gjort!\n\nDet enda som saknas i ditt svar är **enheten**. I fysik är enheten jätteviktig för att visa vad siffran faktiskt betyder. Eftersom du har räknat ut en acceleration ska svaret avslutas med **m/s²** (meter per sekundkvadrat). Det helt korrekta svaret är alltså **a = 2,5 m/s²**.\n\n**Testa gärna den här liknande övningsuppgiften:**\nRäkna ut accelerationen om en bil ökar sin hastighet med 12 m/s på 4 sekunder. *(Kom ihåg enheten i svaret!)*\n\nFortsätt det fina arbetet!",
+          "studentWork": "a = 2.5",
+          "correctAnswer": null
+        }
+      ],
+      "totalScore": 9.0,
+      "maxScore": 18.0,
+      "percentage": 50.0,
+      "grade": null,
+      "feedback": null,
+      "scannedAt": "2026-08-18T15:42:54.221084",
+      "gradedAt": null
+    }
+  ]
+}
